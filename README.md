@@ -14,4 +14,4 @@ The page is then at `https://cakedev0.github.io/profiles/scipy-9/main.html`. Don
 
 ## Profiles
 
-- `scipy-9`: `import sklearn.linear_model` with different SciPy versions, for [cakedev0/scipy#9](https://github.com/cakedev0/scipy/pull/9): [1.18.1](https://cakedev0.github.io/profiles/scipy-9/1.18.1.html), [2.0.0rc1](https://cakedev0.github.io/profiles/scipy-9/2.0.0rc1.html), [2.0.0rc1 with the PR](https://cakedev0.github.io/profiles/scipy-9/2.0.0rc1-pr.html)
+- `scipy-9`: `import scipy.special, scipy.stats, scipy.signal, scipy.ndimage` with different SciPy versions, for [cakedev0/scipy#9](https://github.com/cakedev0/scipy/pull/9): [1.18.1](https://cakedev0.github.io/profiles/scipy-9/1.18.1.html), [2.0.0rc1](https://cakedev0.github.io/profiles/scipy-9/2.0.0rc1.html), [2.0.0rc1 with the PR](https://cakedev0.github.io/profiles/scipy-9/2.0.0rc1-pr.html)
